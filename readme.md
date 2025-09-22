@@ -1,5 +1,8 @@
 # Lost in the Lab
 
+This project, "Lost in the Lab," was the final project for the **INHN0006 Fundamentals of Programming** course, taught by Prof. Dr. Stefan Wagner. It's a top-down 2D maze survival game designed to demonstrate key programming concepts. You play as **Dr. Nova**, a scientist trapped in a research facility where an experimental AI system has gone rogue, activating the self-destruct protocol. To escape, you must navigate a dangerous labyrinth, avoid traps and enemies, and find the key to unlock the exit before time runs out.
+
+
 ## Background Story
 You are **Dr. Nova**, a scientist working in **NovaTech’s** cutting-edge research facility. During an experimental AI system test, **NEURA**, a rogue artificial intelligence developed by Dr. Nova and his team, experiences a critical bug. The malfunction triggers an automatic lockdown sequence and activates the facility’s self-destruct protocol, sealing you inside a labyrinth of corridors and locked doors. Now, the very security systems designed to protect the lab have turned against you—rogue drones patrol the halls, lethal traps block your path, and survival is uncertain. To escape, you must collect override codes (keys) to disable the lockdown and find your way to the exit before time runs out.
 
